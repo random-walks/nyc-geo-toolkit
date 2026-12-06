@@ -22,7 +22,7 @@ keywords = [
   "geospatial",
 ]
 classifiers = [
-  "Development Status :: 5 - Production/Stable",
+  "Development Status :: 4 - Beta",
   "Intended Audience :: Developers",
   "Intended Audience :: Science/Research",
   "License :: OSI Approved :: MIT License",
@@ -43,10 +43,9 @@ dependencies = []
 [project.urls]
 Homepage = "https://github.com/random-walks/nyc-geo-toolkit"
 "Documentation" = "https://nyc-geo-toolkit.readthedocs.io/"
-Portfolio = "https://blaiseab.com/"
+Portfolio = "https://blaiseoss.com/projects/nyc-geo-toolkit"
 "Bug Tracker" = "https://github.com/random-walks/nyc-geo-toolkit/issues"
-Discussions = "https://github.com/random-walks/nyc-geo-toolkit/discussions"
-Changelog = "https://github.com/random-walks/nyc-geo-toolkit/releases"
+Changelog = "https://nyc-geo-toolkit.readthedocs.io/en/latest/changelog/"
 
 [project.optional-dependencies]
 dataframes = ["pandas>=2.3.3"]
