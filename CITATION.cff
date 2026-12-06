@@ -8,7 +8,7 @@ type: software
 authors:
   - family-names: Albis-Burdige
     given-names: Blaise
-    website: https://blaiseab.com/
+    website: https://blaiseoss.com/
 repository-code: https://github.com/random-walks/nyc-geo-toolkit
 url: https://nyc-geo-toolkit.readthedocs.io
 license: MIT

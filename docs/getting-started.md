@@ -6,16 +6,18 @@ notebook.
 ## Install
 
 ```bash
-pip install nyc-geo-toolkit
+uv add nyc-geo-toolkit
 ```
 
 Optional extras:
 
 ```bash
-pip install "nyc-geo-toolkit[dataframes]"
-pip install "nyc-geo-toolkit[spatial]"
-pip install "nyc-geo-toolkit[all]"
+uv add "nyc-geo-toolkit[dataframes]"
+uv add "nyc-geo-toolkit[spatial]"
+uv add "nyc-geo-toolkit[all]"
 ```
+
+With pip, use `pip install` with the same package and extras names.
 
 ## List supported boundary layers
 
@@ -105,7 +107,7 @@ print(radius, round(distance), len(polygon))
 ## Use the optional basemap helpers
 
 These helpers require the `spatial` extra:
-`pip install "nyc-geo-toolkit[spatial]"`.
+`uv add "nyc-geo-toolkit[spatial]"`.
 
 ```python
 from nyc_geo_toolkit import bbox_around, to_web_mercator
