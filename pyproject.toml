@@ -89,6 +89,7 @@ addopts = ["-ra", "--showlocals"]
 strict = true
 markers = [
   "unit: fast local tests for package development",
+  "integration: heavier workflow or live-service tests (deselected in CI)",
   "optional: tests that exercise optional dependency-backed features",
 ]
 filterwarnings = [

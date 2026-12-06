@@ -1,5 +1,17 @@
 # Changelog
 
+## Unreleased
+
+- security: refresh `uv.lock` for the 2026-12 dependency audit (Pillow
+    13.0.0 / 12.3.0 on Python 3.10, certifi 2026.11.20, urllib3 2.8.0,
+    pymdown-extensions, and others). Only the development/CI lock changes;
+    the core still has zero runtime dependencies.
+- ci: Dependabot now also watches the `uv` ecosystem (monthly, minor/patch
+    grouped); Actions bumped to current majors; fix the prettier failure
+    that kept "Lint and types" red on `main`.
+- test: register the `integration` pytest marker (pytest 9.2 rejects
+    unregistered markers in `-m` expressions).
+
 ## 0.4.1
 
 - align `examples/boundary-explorer-tearsheet/` with jellycell
