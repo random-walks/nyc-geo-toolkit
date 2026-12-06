@@ -5,12 +5,12 @@
 [![PyPI version][pypi-version]][pypi-link]
 [![PyPI platforms][pypi-platforms]][pypi-link]
 
-![nyc-geo-toolkit cover figure](docs/assets/images/generated/nyc-geo-toolkit-cover.png)
+![nyc-geo-toolkit cover figure](https://raw.githubusercontent.com/random-walks/nyc-geo-toolkit/main/docs/assets/images/generated/nyc-geo-toolkit-cover.png)
 
 Reusable NYC geography resources, normalization helpers, and boundary loaders
 for Python tools.
 
-Authored by [Blaise Albis-Burdige](https://blaiseab.com/).
+Authored by [Blaise Albis-Burdige](https://blaiseoss.com/).
 
 ## Why this exists
 
@@ -44,19 +44,23 @@ packages:
 | ---------------------------------------------------------------- | -------------------------------------------- |
 | [`nyc311`](https://github.com/random-walks/nyc311)               | 311 service request analysis and aggregation |
 | [`subway-access`](https://github.com/random-walks/subway-access) | Subway accessibility and coverage analysis   |
-| [`nyc-mesh`](https://github.com/random-walks/nyc-mesh)           | Community mesh network coverage analysis     |
 
-All three depend on the stable `nyc_geo_toolkit` namespace for boundary data,
-normalization, and spatial primitives.
+Both depend on the `nyc_geo_toolkit` namespace for boundary data,
+normalization, and spatial primitives. A third sibling,
+[`nyc-mesh`](https://github.com/random-walks/nyc-mesh), converts NYC CityGML
+and LiDAR releases into web-ready 3D geodata; it does not depend on this
+package.
 
 ## Install
 
 ```bash
-pip install nyc-geo-toolkit              # zero-dependency base
-pip install "nyc-geo-toolkit[dataframes]" # + pandas helpers
-pip install "nyc-geo-toolkit[spatial]"    # + geopandas, shapely, contextily
-pip install "nyc-geo-toolkit[all]"        # everything
+uv add nyc-geo-toolkit                # zero-dependency base
+uv add "nyc-geo-toolkit[dataframes]"  # + pandas helpers
+uv add "nyc-geo-toolkit[spatial]"     # + geopandas, shapely, contextily
+uv add "nyc-geo-toolkit[all]"         # everything
 ```
+
+With pip: `pip install nyc-geo-toolkit` (same extras).
 
 ## Quick start
 
@@ -116,7 +120,7 @@ polygon = build_circle_polygon(40.7128, -74.006, 800)  # 24-sided circle
 | **Discovery & loading** | `list_boundary_layers()`, `list_boundary_values()`, `load_nyc_boundaries()`, `load_nyc_boundaries_geodataframe()`     |
 | **Normalization**       | `normalize_borough_name()`, `normalize_boundary_layer()`, `normalize_boundary_value()`, `normalize_boundary_values()` |
 | **Geodesy**             | `haversine_distance_meters()`, `walk_radius_meters()`, `build_circle_polygon()`                                       |
-| **Spatial helpers**     | `add_osm_basemap()`, `to_web_mercator()`, `bbox_around()`, `clip_boundaries_to_bbox()`                                |
+| **Spatial helpers**     | `add_osm_basemap()`, `to_web_mercator()`, `bbox_around()`, `clip_boundaries_to_bbox()`, `centroids_from_boundaries()` |
 | **Conversion**          | `boundaries_to_geojson()`, `boundaries_to_dataframe()`                                                                |
 | **Models & constants**  | `BoundaryCollection`, `BoundaryFeature`, `BoundaryLayerSpec`, `BOROUGH_*`, `SUPPORTED_BOROUGHS`                       |
 
@@ -126,14 +130,14 @@ Full reference: [API docs](https://nyc-geo-toolkit.readthedocs.io/en/latest/api/
 
 The repo ships self-contained examples under `examples/`:
 
-- [`examples/about-the-data/`](examples/about-the-data/) -- kitchen-sink
+- [`examples/about-the-data/`](https://github.com/random-walks/nyc-geo-toolkit/tree/main/examples/about-the-data) -- kitchen-sink
     visualization of every boundary layer and spatial helper (generates the cover
     figure above)
-- [`examples/boundary-quickstart/`](examples/boundary-quickstart/) -- basic
+- [`examples/boundary-quickstart/`](https://github.com/random-walks/nyc-geo-toolkit/tree/main/examples/boundary-quickstart) -- basic
     boundary loading and GeoJSON export
-- [`examples/normalization-demo/`](examples/normalization-demo/) -- input
+- [`examples/normalization-demo/`](https://github.com/random-walks/nyc-geo-toolkit/tree/main/examples/normalization-demo) -- input
     normalization showcase
-- [`examples/boundary-explorer-tearsheet/`](examples/boundary-explorer-tearsheet/)
+- [`examples/boundary-explorer-tearsheet/`](https://github.com/random-walks/nyc-geo-toolkit/tree/main/examples/boundary-explorer-tearsheet)
     -- interop showcase with
     [factor-factory](https://github.com/random-walks/factor-factory) and
     [jellycell](https://github.com/random-walks/jellycell): loads community

@@ -41,19 +41,18 @@ compatibility promises.
 
 ## Ecosystem pattern
 
-`nyc311` is the first consumer of this package, and `nyc-mesh` and
-`subway-access` follow the same pattern: depend on the shared toolkit surface,
-then add project-specific helpers in the consumer repo.
+`nyc311` was the first consumer of this package, and `subway-access` follows
+the same pattern: depend on the shared toolkit surface, then add
+project-specific helpers in the consumer repo. (`nyc-mesh`, the 3D geodata
+sibling, does not depend on the toolkit.)
 
 ```mermaid
 flowchart TB
     toolkit["nyc-geo-toolkit"] --> publicApi["Stable top-level API"]
     toolkit --> contractTests["Consumer contract tests"]
     publicApi --> nyc311["nyc311"]
-    publicApi --> nycMesh["nyc-mesh"]
     publicApi --> subwayAccess["subway-access"]
     contractTests -.-> nyc311
-    contractTests -.-> nycMesh
     contractTests -.-> subwayAccess
 ```
 

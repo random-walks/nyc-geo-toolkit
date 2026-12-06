@@ -8,7 +8,7 @@ Dense one-pager for agents working in this repo. Canonical wider guide is [`AGEN
 
 - [`random-walks/nyc311`](https://github.com/random-walks/nyc311) — 311 service-request analytics. Consumes boundary loaders + normalization helpers.
 - [`random-walks/subway-access`](https://github.com/random-walks/subway-access) — subway accessibility analytics. Consumes boundary loaders + geodesy helpers.
-- [`random-walks/nyc-mesh`](https://github.com/random-walks/nyc-mesh) — community mesh network analytics.
+- [`random-walks/nyc-mesh`](https://github.com/random-walks/nyc-mesh) — CityGML/LiDAR → 3D geodata. Sibling only; does not depend on this package.
 
 Both active downstream packages pin something like `nyc-geo-toolkit>=0.3.0,<0.4`. **Any change to the public API touches them.** Read [`.claude/skills/downstream-compat.md`](.claude/skills/downstream-compat.md) before editing `_loaders.py` / `_models.py` / `_normalize.py` / `_geodesy.py` / `_basemap.py` / `_constants.py`.
 

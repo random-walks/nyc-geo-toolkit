@@ -9,7 +9,7 @@ Every NYC data project needs borough boundaries, ZIP lookups, and district
 normalization. This package ships canonical boundary GeoJSON and a stable Python
 API so downstream tools don't duplicate that work.
 
-Authored by [Blaise Albis-Burdige](https://blaiseab.com/).
+Authored by [Blaise Albis-Burdige](https://blaiseoss.com/).
 
 ## What this package provides
 
@@ -26,16 +26,18 @@ Authored by [Blaise Albis-Burdige](https://blaiseab.com/).
 ## Install
 
 ```bash
-pip install nyc-geo-toolkit
+uv add nyc-geo-toolkit
 ```
 
 Optional helpers:
 
 ```bash
-pip install "nyc-geo-toolkit[dataframes]"
-pip install "nyc-geo-toolkit[spatial]"
-pip install "nyc-geo-toolkit[all]"
+uv add "nyc-geo-toolkit[dataframes]"
+uv add "nyc-geo-toolkit[spatial]"
+uv add "nyc-geo-toolkit[all]"
 ```
+
+With pip: `pip install nyc-geo-toolkit` (same extras).
 
 ## Quickstart
 
@@ -56,8 +58,10 @@ packages:
 | ---------------------------------------------------------------- | -------------------------------------------- |
 | [`nyc311`](https://github.com/random-walks/nyc311)               | 311 service request analysis and aggregation |
 | [`subway-access`](https://github.com/random-walks/subway-access) | Subway accessibility and coverage analysis   |
-| [`nyc-mesh`](https://github.com/random-walks/nyc-mesh)           | Community mesh network coverage analysis     |
 
-All three depend on the stable `nyc_geo_toolkit` namespace for boundary data,
-normalization, and spatial primitives. See [Architecture](architecture.md) for
+Both depend on the `nyc_geo_toolkit` namespace for boundary data,
+normalization, and spatial primitives. A third sibling,
+[`nyc-mesh`](https://github.com/random-walks/nyc-mesh), converts NYC CityGML
+and LiDAR releases into web-ready 3D geodata; it does not depend on this
+package. See [Architecture](architecture.md) for
 how the ecosystem fits together.
