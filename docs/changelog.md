@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.4.2
 
 - docs: correct the ecosystem table. `nyc-mesh` is the CityGML/LiDAR → 3D
     geodata sibling and does not depend on this package.
